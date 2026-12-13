@@ -8,6 +8,9 @@ Con el alias `alwaysdata` de `\~/.ssh/config`,
 
 `git clone alwaysdata:repos/web.git`.
 
+## Clonar la web desde GitHub
+
+`git clone https://github.com/Ib314/web.git`.
 
 
 \## Configurar Git
